@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#11151b">
+<title>Arushi | Aerospace Engineering Portfolio</title>
+<style>
+:root{--bg:#101419;--panel:#171e25;--panel2:#1d2730;--text:#f1f0eb;--muted:#aab4bb;--accent:#b8c8c5;--line:rgba(230,240,238,.13);--gold:#c6ad83}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:5;background:rgba(16,20,25,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:.04em}.brand span{color:var(--gold)}.links{display:flex;gap:27px;color:var(--muted);font-size:13px}.links a:hover{color:var(--text)}
+.hero{min-height:620px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:60px;padding:90px 0 80px}.eyebrow,.kicker{color:var(--gold);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}.hero h1{font-family:Georgia,serif;font-size:clamp(58px,8vw,100px);line-height:.98;font-weight:400;letter-spacing:-.045em;margin:22px 0}.hero h1 em{color:var(--accent);font-weight:400}.hero p{max-width:590px;color:var(--muted);font-size:16px}.actions{display:flex;gap:13px;margin-top:30px;flex-wrap:wrap}.btn{padding:12px 19px;border:1px solid var(--line);border-radius:3px;font-size:13px;letter-spacing:.04em}.btn.primary{background:var(--text);color:#14191e;border-color:var(--text)}.hero-art{height:390px;border:1px solid var(--line);background:linear-gradient(145deg,#25333a,#12191f 65%);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(220,235,230,.2);border-radius:50%;width:320px;height:320px}.hero-art:after{width:235px;height:235px}.orbit{position:absolute;width:390px;height:120px;border:1px solid rgba(198,173,131,.55);transform:rotate(-28deg);border-radius:50%}.plane{font-size:100px;filter:grayscale(1);z-index:1;transform:rotate(-12deg)}.art-label{position:absolute;bottom:22px;left:24px;color:#c5d0ce;font-size:10px;letter-spacing:.2em}
+section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:35px}.section-head h2{font:400 clamp(35px,5vw,52px)/1.1 Georgia,serif;margin:10px 0 0}.section-head p{color:var(--muted);max-width:390px;font-size:13px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about-copy{font:22px/1.55 Georgia,serif;color:#e5e7e1}.about-copy span{color:var(--gold)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact,.card{background:var(--panel);border:1px solid var(--line);padding:22px}.fact small{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.fact strong{display:block;margin-top:7px;font-size:15px;font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{min-height:210px;display:flex;flex-direction:column}.card .num{color:var(--gold);font:italic 18px Georgia}.card h3{font:400 23px Georgia;margin:22px 0 8px}.card p{font-size:13px;color:var(--muted);margin:0}.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:22px}.tag{font-size:10px;border:1px solid var(--line);padding:4px 9px;color:#c5cfce}
+.achievements{display:grid;grid-template-columns:1fr 1fr;gap:14px}.achievement{padding:25px 26px;border-left:2px solid var(--gold);background:var(--panel)}.achievement strong{font:400 23px Georgia;display:block}.achievement p{color:var(--muted);font-size:13px;margin:6px 0 0}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{background:var(--panel2);padding:17px 18px;border:1px solid var(--line);font-size:13px}
+.edu{display:grid;grid-template-columns:180px 1fr;gap:25px;padding:23px 0;border-bottom:1px solid var(--line)}.edu time{color:var(--gold);font-size:12px;letter-spacing:.1em}.edu h3{font:400 22px Georgia;margin:0}.edu p{color:var(--muted);font-size:13px;margin:5px 0 0}
+.contact{background:var(--panel);padding:38px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{font:400 38px Georgia;margin:8px 0}.contact p{color:var(--muted);font-size:13px}.contact a{border-bottom:1px solid var(--gold);padding-bottom:5px;font-size:13px}
+footer{padding:25px 0;color:#89939a;font-size:11px;display:flex;justify-content:space-between}
+@media(max-width:760px){.links{gap:12px;font-size:11px}.hero{grid-template-columns:1fr;padding:65px 0;gap:35px}.hero-art{height:270px}.about-grid,.cards,.achievements{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:15px}.edu{grid-template-columns:1fr;gap:5px}.contact{display:block;padding:27px}.contact a{display:inline-block;margin-top:15px}}
+@media(max-width:420px){.links a:nth-child(2),.links a:nth-child(3){display:none}.skills{grid-template-columns:1fr 1fr}.hero h1{font-size:60px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="brand" href="#home">A<span>.</span></a><div class="links"><a href="#about">About</a><a href="#work">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div></div></nav>
+<main class="wrap">
+<header class="hero" id="home">
+ <div><div class="eyebrow">Aerospace Engineering · Portfolio</div><h1>Arushi<br><em>in motion.</em></h1><p>A first-year Aerospace Engineering student, curious about flight, design and the engineering that turns ideas into reality. I enjoy learning by building, exploring new technologies and challenging myself through sport.</p><div class="actions"><a class="btn primary" href="#work">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a></div></div>
+ <div class="hero-art" aria-label="Abstract aerospace-inspired design"><div class="orbit"></div><div class="plane">✈</div><div class="art-label">DESIGN · DISCIPLINE · DISCOVERY</div></div>
+</header>
+<section id="about"><div class="section-head"><div><div class="kicker">01 / The person behind the work</div><h2>Curious by nature.<br>Driven by purpose.</h2></div><p>My interests sit at the intersection of aerospace, creativity and continuous improvement.</p></div>
+<div class="about-grid"><div class="about-copy">I am building my foundation in <span>aerospace engineering</span> while developing practical skills in design, communication and teamwork. Taekwondo has taught me discipline, resilience and the value of consistent effort.</div><div class="facts"><div class="fact"><small>Current programme</small><strong>B.Tech Aerospace Engineering</strong></div><div class="fact"><small>Academic stage</small><strong>First Year</strong></div><div class="fact"><small>University</small><strong>Lovely Professional University</strong></div><div class="fact"><small>Core interests</small><strong>Flight · UAVs · Design</strong></div></div></div></section>
+<section id="work"><div class="section-head"><div><div class="kicker">02 / Selected work</div><h2>Learning through making.</h2></div><p>Early-stage engineering work and creative skills that I am continuing to develop.</p></div>
+<div class="cards">
+ <article class="card"><div class="num">01</div><h3>Non-Powered Glider</h3><p>First-year aerospace project focused on the design and basic performance analysis of a non-powered glider.</p><div class="tagrow"><span class="tag">Aerodynamics</span><span class="tag">Aircraft Design</span></div></article>
+ <article class="card"><div class="num">02</div><h3>UAV & Flight Systems</h3><p>Exploring unmanned aerial vehicles, flight principles and the role of emerging technologies in aerospace applications.</p><div class="tagrow"><span class="tag">UAV</span><span class="tag">Research</span></div></article>
+ <article class="card"><div class="num">03</div><h3>Visual Communication</h3><p>Creating presentations, graphics and digital content with a focus on clarity, structure and clean visual design.</p><div class="tagrow"><span class="tag">Canva</span><span class="tag">Presentation Design</span></div></article>
+</div></section>
+<section id="achievements"><div class="section-head"><div><div class="kicker">03 / Beyond the classroom</div><h2>Discipline in action.</h2></div><p>Sport has shaped the way I approach goals: with preparation, focus and persistence.</p></div>
+<div class="achievements">
+ <div class="achievement"><strong>Silver Medal</strong><p>Open International Taekwondo Championship · International participation</p></div>
+ <div class="achievement"><strong>Gold Medal</strong><p>Open National Taekwondo Championship</p></div>
+ <div class="achievement"><strong>National-level participation</strong><p>Represented my state at the national stage.</p></div>
+ <div class="achievement"><strong>Competitive athlete</strong><p>ITF Taekwondo · Attacking style · Continuous training and development</p></div>
+</div></section>
+<section><div class="section-head"><div><div class="kicker">04 / Capabilities</div><h2>A growing toolkit.</h2></div><p>Technical foundations and transferable skills I bring to projects and teams.</p></div>
+<div class="skills"><div class="skill">Aerospace fundamentals</div><div class="skill">Basic CAD learning</div><div class="skill">Canva & graphic design</div><div class="skill">Video editing</div><div class="skill">Presentation design</div><div class="skill">Content writing</div><div class="skill">Communication</div><div class="skill">Teamwork & discipline</div></div></section>
+<section><div class="section-head"><div><div class="kicker">05 / Education</div><h2>Building the foundation.</h2></div></div>
+<div class="edu"><time>2026 — PRESENT</time><div><h3>B.Tech · Aerospace Engineering</h3><p>Lovely Professional University · First Year</p></div></div>
+<div class="edu"><time>2025 — 2026</time><div><h3>Class XII</h3><p>73% · Senior Secondary Education</p></div></div>
+<div class="edu"><time>2024</time><div><h3>Class X</h3><p>86.2% · Secondary Education</p></div></div>
+</section>
+<section id="contact"><div class="contact"><div><div class="kicker">06 / Let's connect</div><h2>Open to learning<br>and collaboration.</h2><p>For academic projects, creative work and meaningful opportunities.</p></div><a href="https://www.linkedin.com/in/arushi-877830419/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div></section>
+<footer><span>© <span id="year"></span> Arushi · Personal Portfolio</span><span>Designed with curiosity & intent.</span></footer>
+</main>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
